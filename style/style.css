@@ -1,0 +1,98 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.navigation{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: aliceblue;
+    padding: 0px 40px 0px 40px;
+}
+.angkor-logo{
+    flex: 1;
+}
+.nav-bar{
+    display: flex;
+    gap: 40px;
+    flex: 1;
+}
+
+.angkor-text{
+    display: flex;
+    gap: 20px;
+    padding: 80px 40px 0px 40px;
+}
+.angkor-head{
+    flex: 1;
+}
+.angkor-sub{
+    flex: 1;
+}
+
+.pic-describe{
+    padding: 80px 40px 0px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.pic-box{
+    display: flex;
+    gap: 20px;
+}
+#pic-box{
+    border-radius: 10px;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding-top: 80px;
+}
+.foot1{
+    display: flex;
+    gap: 80px;
+    text-align: center;
+    justify-content: center;
+    padding:0px 100px 0px 100px;
+}
+
+.foot-head{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    padding:0px 120px 0px 120px;
+}
+.foot-p, .angkor-sub{
+    font-size: x-large;
+}
+.foot{
+    font-size: large;
+}
+
+.foot3{
+    display: flex;
+    gap: 20px;
+    padding: 0px 40px 0px 40px;
+}
+.foot3-box{
+    flex: 1;
+    padding: 14px 14px 40px 14px;
+    background-color: rgba(181, 221, 221, 0.322);
+    margin-bottom: 40px;
+    /* display: flex; */
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 10px;
+}
+
+#foot-pic{
+    border-radius: 10px;
+}
+marquee{
+    color: rgb(7, 101, 156);
+    font-size: large;
+}
